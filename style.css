@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.place {
+  display: flex;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+  padding: 10px;
+  background: #f9f9f9;
+}
+
+.place img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.place h2 {
+  margin: 0;
+}
+
+.place a {
+  color: blue;
+  text-decoration: none;
+}
